@@ -1,14 +1,106 @@
-<!-- 打字动效：保持默认宽度，适配容器 -->
-![Typing SVG](https://readme-typing-svg.demolab.com/?lines=人生一世，几何为欢？&width=400)
+# Hi, I'm JiHeWeiHuan ✨
 
-<!-- GitHub Stats：宽度450，高度180 -->
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=JiHeWeiHuan&card_width=450&card_height=180)](https://github.com/anuraghazra/github-readme-stats)
+### 一个喜欢把想法做成产品的开发者 · Open to opportunities
 
-<!-- Top Langs：宽度450，高度180 -->
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JiHeWeiHuan&card_width=450&card_height=180)
+<div align="center">
 
-<!-- 活动图：宽度100%（自适应），高度250 -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JiHeWeiHuan" alt="Activity Graph" width="100%" height="250" />
+![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=22&duration=3000&pause=900&color=E88FB1&center=true&vCenter=true&width=700&lines=Build+with+curiosity%2C+ship+with+care.;把复杂的事情做得清晰、好用、漂亮。;欢迎来到我的小小代码花园+🌷)
 
-<!-- LeetCode卡片：宽度450，高度200 -->
-<img src="https://stats.justsong.cn/api/leetcode?username=jiheweihuan2333&cn=true" alt="LeetCode Stats" width="450" height="200" />
+
+
+</div>
+
+## 🌸 关于我
+
+你好，我是 **Chen / JiHeWeiHuan**。
+
+我是一个正在持续成长的开发者，也是一位 **MTF**。我喜欢写代码、做界面、研究新技术，也在认真把每一个小想法打磨成真正可以使用的东西。
+
+我相信好的技术作品不只有“能运行”这一条标准，还应该：
+
+- **清晰**：让使用者不需要猜它该怎么用；
+- **可靠**：认真处理边界情况，尊重用户的数据与体验；
+- **有审美**：功能和视觉都值得被好好对待；
+- **能落地**：从想法、实现到迭代，持续把事情做完。
+
+目前我希望寻找能够参与 **软件开发、工具产品、前端 / 桌面应用、自动化与工程实践** 的机会，也欢迎友善、尊重多元身份的团队与我交流。
+
+## 🛠️ 我正在做什么
+
+| 方向 | 关键词 |
+| --- | --- |
+| 产品与界面 | Fluent Design、桌面应用、交互体验、视觉细节 |
+| 工程实践 | Python、Rust、HTML / CSS、自动化工具 |
+| 个人成长 | 代码质量、产品思维、持续学习、把项目做完整 |
+
+## ✦ 代表项目
+
+### 
+
+### [jiheweihuan.github.io](https://github.com/JiHeWeiHuan/jiheweihuan.github.io)
+
+我的个人主页项目，用来整理个人信息、作品与持续更新的内容。
+
+### [rubbishsorting](https://github.com/JiHeWeiHuan/rubbishsorting)
+
+垃圾分类宣传网站，把信息整理成更直观、易理解的网页体验。
+
+## 💻 技术栈
+
+### 语言
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+### 系统
+
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=222222)
+
+### 工具
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
+
+### 设备 / 运行形态
+
+![Desktop](https://img.shields.io/badge/Desktop%20Apps-6C63FF?style=flat-square&logo=googlechrome&logoColor=white)
+![Web](https://img.shields.io/badge/Web-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![Terminal](https://img.shields.io/badge/Terminal-241F31?style=flat-square&logo=gnometerminal&logoColor=white)
+
+> 我更在意“能否解决真实问题”，而不是把技能图标堆得很满。技术栈会随着项目持续扩展。
+
+## 📌 我适合怎样的合作
+
+- 有明确目标，也愿意讨论方案与取舍的团队；
+- 重视代码质量、用户体验和长期维护的项目；
+- 尊重个体差异、反对歧视，能够让人安心工作的环境；
+- 可以让我持续学习，并对真实产品产生贡献的机会。
+
+如果你正在寻找一位 **认真、愿意学习、关注体验、能把事情推进下去的开发者**，欢迎联系我。
+
+## 📮 联系我
+
+- GitHub：[@JiHeWeiHuan](https://github.com/JiHeWeiHuan)
+- Gmail: kevinyuitrit@gmail.com
+
+  
+
+<div align="center">
+
+### Thanks for stopping by 🌷
+
+<sub>愿每一行代码，都让世界变得更清晰一点。</sub>
+
+<br><br>
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JiHeWeiHuan&show_icons=true&hide_border=true&bg_color=fffafd&title_color=e88fb1&icon_color=f3b562&text_color=665c70&ring_color=e88fb1)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JiHeWeiHuan&layout=compact&hide_border=true&bg_color=fffafd&title_color=e88fb1&text_color=665c70)
+
+</div>
