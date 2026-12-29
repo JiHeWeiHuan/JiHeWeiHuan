@@ -1,4 +1,4 @@
-# Hi, I'm JiHeWeiHuan ✨
+# Hi, I'm JiHeWeiHuan（几何为欢） ✨
 
 ### 一个喜欢把想法做成产品的开发者 · Open to opportunities
 
@@ -12,7 +12,7 @@
 
 ## 🌸 关于我
 
-你好，我是 **Chen / JiHeWeiHuan**。
+你好，我是 **JiHeWeiHuan（集合为欢）**。
 
 我是一个正在持续成长的开发者，也是一位 **MTF**。我喜欢写代码、做界面、研究新技术，也在认真把每一个小想法打磨成真正可以使用的东西。
 
