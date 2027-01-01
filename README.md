@@ -12,7 +12,7 @@
 
 ## 🌸 关于我
 
-你好，我是 **JiHeWeiHuan（集合为欢）**。
+你好，我是 **JiHeWeiHuan（几何为欢）**。
 
 我是一个正在持续成长的开发者，也是一位 **MTF**。我喜欢写代码、做界面、研究新技术，也在认真把每一个小想法打磨成真正可以使用的东西。
 
@@ -88,7 +88,6 @@
 ![WorkBuddy](https://img.shields.io/badge/WorkBuddy-008874?style=flat-square)
 ![OpenCode](https://img.shields.io/badge/OpenCode-292929?style=flat-square&logo=opencode&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-4266CC?style=flat-square)
-![Antigravity Tools](https://img.shields.io/badge/Antigravity%20Tools-7144AE?style=flat-square)
 ![Orca](https://img.shields.io/badge/Orca-202020?style=flat-square)
 
 ![010 Editor](https://img.shields.io/badge/010%20Editor-A85800?style=flat-square)
