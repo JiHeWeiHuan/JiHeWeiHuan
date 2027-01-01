@@ -94,6 +94,7 @@
 
 ## 📮 联系我
 
+- 个人网站：[blog.yuitrit.win](https://blog.yuitrit.win/)
 - GitHub：[@JiHeWeiHuan](https://github.com/JiHeWeiHuan)
 - Gmail: kevinyuitrit@gmail.com
 
