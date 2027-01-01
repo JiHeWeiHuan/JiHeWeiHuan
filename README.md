@@ -35,7 +35,15 @@
 
 ## ✦ 代表项目
 
-### 
+### 💌 [星屑邮局 · Starfall Post Office](https://github.com/JiHeWeiHuan/Starfall-Post-Office)
+
+把芽芽从窗口上方松开，她会弹一下，坐在窗沿晃腿。等澪澪和雪绵也来了，她们会起身让座、贴贴，偶尔聊几句悄悄话。
+
+我用 **C# / WinForms** 做了这款 Windows 像素桌宠，把 24×24 逐帧动画、碰撞回弹和多人排座放进一个可离线运行的 EXE。想安静工作时，也可以只留一位伙伴。
+
+[![星屑邮局 · 三位桌宠的拥抱、悬空与打盹动画](https://raw.githubusercontent.com/JiHeWeiHuan/Starfall-Post-Office/main/docs/Life.gif)](https://github.com/JiHeWeiHuan/Starfall-Post-Office)
+
+🩵 [项目源码](https://github.com/JiHeWeiHuan/Starfall-Post-Office) · 🩷 [30 秒宣传片](https://github.com/JiHeWeiHuan/Starfall-Post-Office/releases/download/v2.2.0/Starfall-PV.mp4) · 🤍 [下载 Windows 版](https://github.com/JiHeWeiHuan/Starfall-Post-Office/releases/latest)
 
 ### [jiheweihuan.github.io](https://github.com/JiHeWeiHuan/jiheweihuan.github.io)
 
