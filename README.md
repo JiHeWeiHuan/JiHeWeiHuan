@@ -78,6 +78,23 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
+![RustRover](https://img.shields.io/badge/RustRover-19191C?style=flat-square&logo=jetbrains&logoColor=white)
+![Remix Desktop](https://img.shields.io/badge/Remix%20Desktop-324B87?style=flat-square)
+
+![Codex](https://img.shields.io/badge/Codex-101828?style=flat-square)
+![DSH Desktop](https://img.shields.io/badge/DSH%20Desktop-242424?style=flat-square)
+![WorkBuddy](https://img.shields.io/badge/WorkBuddy-008874?style=flat-square)
+![OpenCode](https://img.shields.io/badge/OpenCode-292929?style=flat-square&logo=opencode&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4266CC?style=flat-square)
+![Antigravity Tools](https://img.shields.io/badge/Antigravity%20Tools-7144AE?style=flat-square)
+![Orca](https://img.shields.io/badge/Orca-202020?style=flat-square)
+
+![010 Editor](https://img.shields.io/badge/010%20Editor-A85800?style=flat-square)
+![Burp Suite Community](https://img.shields.io/badge/Burp%20Suite%20Community-C44614?style=flat-square&logo=burpsuite&logoColor=white)
+![Cheat Engine](https://img.shields.io/badge/Cheat%20Engine-30567A?style=flat-square)
+![IDA](https://img.shields.io/badge/IDA-704636?style=flat-square)
+![Nmap / Zenmap](https://img.shields.io/badge/Nmap%20%2F%20Zenmap-365D81?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 
 ### 设备 / 运行形态
 
