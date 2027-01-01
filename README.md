@@ -49,6 +49,8 @@
 
 我的个人主页项目，用来整理个人信息、作品与持续更新的内容。
 
+[![几何为欢的云站 · 博客首页截图](assets/blog-home.jpg)](https://blog.yuitrit.win/)
+
 ### [rubbishsorting](https://github.com/JiHeWeiHuan/rubbishsorting)
 
 垃圾分类宣传网站，把信息整理成更直观、易理解的网页体验。
