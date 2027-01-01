@@ -107,8 +107,8 @@
 
 <br><br>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JiHeWeiHuan&show_icons=true&hide_border=true&bg_color=fffafd&title_color=e88fb1&icon_color=f3b562&text_color=665c70&ring_color=e88fb1)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=JiHeWeiHuan&show_icons=true&hide_border=true&bg_color=fffafd&title_color=e88fb1&icon_color=f3b562&text_color=665c70&ring_color=e88fb1)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JiHeWeiHuan&layout=compact&hide_border=true&bg_color=fffafd&title_color=e88fb1&text_color=665c70)
+![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=JiHeWeiHuan&layout=compact&hide_border=true&bg_color=fffafd&title_color=e88fb1&text_color=665c70)
 
 </div>
